@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Xoş gəldin</title>
+
+<style>
+body{
+    background:#0a0a0a;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    margin:0;
+    font-family:Arial, sans-serif;
+}
+
+h1{
+    font-size:60px;
+    color:#0ff;
+    text-shadow:
+        0 0 5px #0ff,
+        0 0 10px #0ff,
+        0 0 20px #0ff,
+        0 0 40px #00f,
+        0 0 80px #00f;
+    animation: glow 2s infinite alternate;
+}
+
+
+h2{
+    font-size:25px;
+    color:#fff;
+    text-shadow:
+        0 0 5px #f0f,
+        0 0 10px #f0f,
+        0 0 20px #f0f;
+}
+
+
+@keyframes glow{
+    from{
+        text-shadow:
+            0 0 5px #0ff,
+            0 0 10px #0ff,
+            0 0 20px #0ff;
+    }
+    to{
+        text-shadow:
+            0 0 20px #0ff,
+            0 0 40px #00f,
+            0 0 80px #00f;
+    }
+}
+</style>
+
+</head>
+<body>
+
+<h1>Xoş gəldin!</h1>
+<h2>Çinarə müəllime, salam aleykum necəsən?</h2>
+
+
+</body>
+</html>
